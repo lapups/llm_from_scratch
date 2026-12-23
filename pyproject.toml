@@ -8,6 +8,7 @@ dependencies = [
     "einops>=0.8",
     "einx>=0.4",
     "jaxtyping>=0.3",
+    "modal>=1.7.1",
     "numpy>=2.4",
     "psutil>=7",
     "regex>=2026.3.32",
