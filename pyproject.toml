@@ -1,0 +1,44 @@
+[project]
+name = "llm_from_scratch"
+version = "0.1.0"
+description = "BPE tokenizer, Transformer language model, training loop and decoding, built from scratch"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "einops>=0.8",
+    "einx>=0.4",
+    "jaxtyping>=0.3",
+    "numpy>=2.4",
+    "psutil>=7",
+    "regex>=2026.3.32",
+    "tiktoken>=0.12.0",
+    "torch~=2.11.0",
+    "tqdm>=4.67",
+    "wandb>=0.25",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.0,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "llm_from_scratch"
+module-root = ""
+
+[tool.uv]
+package = true
+python-preference = "managed"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.8",
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.4",
+]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+extend-select = ["UP"]
+ignore = ["F722"]
