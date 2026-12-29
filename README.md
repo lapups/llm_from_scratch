@@ -44,3 +44,9 @@ scratch on top of PyTorch tensor operations.
         --out_dir checkpoints --no-use_wandb
 
 Run with `--help` to see every flag. Resume with `--resume_from checkpoints/ckpt_XXXXXX.pt`.
+
+## Guide
+
+[How a Transformer Language Model Works](docs/transformer_lm_guide.md): a twenty-minute walkthrough of
+every part of this model, with shapes, tiny numeric examples, a complete hand-computed six-token model,
+the training loop, decoding, and the alternatives to each design choice.
